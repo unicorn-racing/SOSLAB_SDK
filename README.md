@@ -6,6 +6,16 @@ in `soslab_sdk/`, with freshleesh's frame-diagnostics counters: `soslab_diag.h`,
 by @freshleesh for UNICORN Racing (history kept). Clone it into a colcon workspace's `src/` and build; CI builds it on
 ROS 2 Jazzy and Humble. BSD-3-Clause (SOSLAB Co., Ltd.; the driver under the same license).
 
+### With an agent
+
+```text
+Clone https://github.com/unicorn-racing/SOSLAB_SDK (branch unicorn) into a ROS 2 (Jazzy or Humble) workspace, read
+README.md, build it following "By hand", give this computer 10.110.1.3/24 on the GL-5's network interface (ask me which
+one), run gl5_node and show me the /scan rate. Ask before using sudo.
+```
+
+### By hand
+
 ```bash
 cd ws/src && git clone https://github.com/unicorn-racing/SOSLAB_SDK.git soslab
 cd .. && rosdep install -y --from-paths src --ignore-src && colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
