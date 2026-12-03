@@ -1,7 +1,8 @@
 # SOSLAB GL-5 for ROS 2 — UNICORN Racing fork of SOSLAB_SDK
 
 Branch **`unicorn`**: the official [SOSLAB SDK](https://github.com/SOSLAB-github/SOSLAB_SDK) **v1.1.0** (`9a1f4c4`,
-unchanged, in `soslab_sdk/`) plus **`soslab_gl5_driver`**, a ROS 2 driver for the **SOSLAB GL-5 2D lidar** written
+in `soslab_sdk/`, with freshleesh's frame-diagnostics counters: `soslab_diag.h`, small hooks in `Netlink.cpp`,
+`Sensor.cpp`, `GL5.cpp`) plus **`soslab_gl5_driver`**, a ROS 2 driver for the **SOSLAB GL-5 2D lidar** written
 by @freshleesh for UNICORN Racing (history kept). Clone it into a colcon workspace's `src/` and build; CI builds it on
 ROS 2 Jazzy and Humble. BSD-3-Clause (SOSLAB Co., Ltd.; the driver under the same license).
 
